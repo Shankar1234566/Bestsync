@@ -1,1 +1,2 @@
 - WPM Profile 1: Adjusted adaptive tempo scaling curve and accuracy threshold 
+- WPM Profile 4: Adjusted adaptive tempo scaling curve and accuracy threshold 
