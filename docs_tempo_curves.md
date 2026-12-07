@@ -11,3 +11,4 @@
 - WPM Profile 31: Adjusted adaptive tempo scaling curve and accuracy threshold 
 - WPM Profile 34: Adjusted adaptive tempo scaling curve and accuracy threshold 
 - WPM Profile 37: Adjusted adaptive tempo scaling curve and accuracy threshold 
+- WPM Profile 40: Adjusted adaptive tempo scaling curve and accuracy threshold 
