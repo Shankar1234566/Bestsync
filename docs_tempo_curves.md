@@ -29,3 +29,4 @@
 - WPM Profile 85: Adjusted adaptive tempo scaling curve and accuracy threshold 
 - WPM Profile 88: Adjusted adaptive tempo scaling curve and accuracy threshold 
 - WPM Profile 91: Adjusted adaptive tempo scaling curve and accuracy threshold 
+- WPM Profile 94: Adjusted adaptive tempo scaling curve and accuracy threshold 
