@@ -3,3 +3,4 @@
 - WPM Profile 7: Adjusted adaptive tempo scaling curve and accuracy threshold 
 - WPM Profile 10: Adjusted adaptive tempo scaling curve and accuracy threshold 
 - WPM Profile 13: Adjusted adaptive tempo scaling curve and accuracy threshold 
+- WPM Profile 16: Adjusted adaptive tempo scaling curve and accuracy threshold 
